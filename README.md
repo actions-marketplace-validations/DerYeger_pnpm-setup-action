@@ -1,3 +1,6 @@
+> This action has been archived.
+> Use [pnpm/setup](https://github.com/pnpm/action-setup) instead.
+
 # pNPM Setup
 
 > GitHub Action for setting up a pNPM environment. Caches dependencies for reduced execution times.
